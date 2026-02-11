@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>ICAO India Flashcard Quiz</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="app">
+    <h1>🇮🇳 ICAO Airport Flashcards</h1>
+
+    <div class="card">
+      <div class="label">ICAO CODE</div>
+      <div id="question" class="question">----</div>
+
+      <input
+        id="answerInput"
+        type="text"
+        placeholder="Type airport name"
+        autocomplete="off"
+      />
+
+      <div class="buttons">
+        <button id="submitBtn">Submit</button>
+        <button id="hintBtn">Hint</button>
+      </div>
+
+      <div id="options" class="options hidden"></div>
+      <div id="feedback" class="feedback"></div>
+      <div id="progress" class="progress"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
